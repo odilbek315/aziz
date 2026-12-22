@@ -1,0 +1,6 @@
+.env
+config/
+backups/
+export/
+*.key
+*.pem

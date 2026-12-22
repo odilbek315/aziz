@@ -1,0 +1,20 @@
+# Duplicati — avtomatik shifrlangan zaxiralash (single-server, BASIC)
+# Maxfiy qiymatlar .env faylida (Git'ga qo'shilmaydi). Namuna: .env.example
+services:
+  duplicati:
+    image: duplicati/duplicati:2.4.1.2-stable   # aniq versiya, "latest" ishlatilmaydi
+    container_name: duplicati
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8200:8200"        # Web UI faqat localhost orqali
+    environment:
+      TZ: ${TZ:-Asia/Tashkent}
+      DUPLICATI__WEBSERVICE_PASSWORD: ${DUPLICATI_UI_PASSWORD:?.env faylida DUPLICATI_UI_PASSWORD ni belgilang}
+      SETTINGS_ENCRYPTION_KEY: ${DUPLICATI_SETTINGS_KEY:?.env faylida DUPLICATI_SETTINGS_KEY ni belgilang}
+    volumes:
+      - ./config:/data                 # Duplicati konfiguratsiyasi va bazasi
+      - ./source-data:/source-data:ro  # zaxiralanadigan ma'lumotlar (faqat o'qish)
+      - ./backups:/backups             # shifrlangan zaxira nusxalari
+      - ./export:/export               # tiklash uchun alohida katalog
+    security_opt:
+      - no-new-privileges:true
