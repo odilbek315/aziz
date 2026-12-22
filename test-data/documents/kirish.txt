@@ -1,0 +1,4 @@
+Sintetik test hujjati #1
+Bu fayl Duplicati zaxiralash kursi uchun yaratilgan. Haqiqiy ma'lumot yo'q.
+Maxsus qidiruv so'zi: OLMAXONSINOV_TEST_SOZI
+Ikkinchi qator: shifrlangan zaxirada bu so'z ochiq matn ko'rinishida topilmasligi kerak.
