@@ -1,0 +1,4 @@
+Soxta mijozlar (hammasi to'qilgan):
+1. Test Mijoz Bir - namuna@example.com
+2. Test Mijoz Ikki - sinov@example.org
+3. Test Mijoz Uch - demo@example.net
