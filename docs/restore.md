@@ -88,6 +88,8 @@ Avval tiklangan tuzilishni ko'ring (Duplicati manba yo'lini tiklangan papka ichi
 find export -type f
 ```
 
+> **Eslatma (API orqali sinovda kuzatilgan, `docs/testing.md`):** `/export` ga tiklaganda `/source-data/` prefiksi tushib qoldi va fayllar to'g'ridan-to'g'ri `export/documents/...` ko'rinishida chiqdi, ya'ni `<TIKLANGAN_PAPKA>` = `export`. UI orqali tiklashda tuzilma boshqacha bo'lishi mumkin; `find export -type f` bilan avval ko'ring. Solishtirishni `scripts/compare.sh` / `scripts/compare.ps1` bilan ham bajarish mumkin.
+
 ### Linux / macOS / Git Bash
 
 ```bash
